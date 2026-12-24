@@ -1,0 +1,16 @@
+[
+  {"query": "Create a new agent skill for turning our incident timelines into structured postmortems.", "should_trigger": true},
+  {"query": "Audit my skill folder against the rubric and tell me why it scores low.", "should_trigger": true},
+  {"query": "Set up evals for my skill that compare against a no-skill baseline and aggregate the results.", "should_trigger": true},
+  {"query": "Validate and package this plugin zip before I share it with the team.", "should_trigger": true},
+  {"query": "My skill description does not trigger reliably on real requests; optimize it against near-miss queries.", "should_trigger": true},
+  {"query": "Turn this rough prompt into a proper skill with references, scripts, and eval files.", "should_trigger": true},
+  {"query": "Security-check this agent skill for prompt injection, credential leaks, and dangerous permissions before I install it.", "should_trigger": true},
+  {"query": "Review this pull request for bugs in the payment module.", "should_trigger": false},
+  {"query": "Why does my website's TLS certificate show as expired in the browser?", "should_trigger": false},
+  {"query": "Write a Python script that turns CSV rows into JSON.", "should_trigger": false},
+  {"query": "Improve the wording of our release notes for the v2 launch.", "should_trigger": false},
+  {"query": "Summarize this incident timeline in three bullets for the status page.", "should_trigger": false},
+  {"query": "Debug why my unit test fails with an assertion error.", "should_trigger": false},
+  {"query": "Create a logo and a color palette for my new brand.", "should_trigger": false}
+]

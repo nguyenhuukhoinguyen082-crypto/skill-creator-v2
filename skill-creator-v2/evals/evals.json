@@ -1,0 +1,52 @@
+{
+  "skill_name": "skill-creator-v2",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Create a new agent skill for turning raw incident timelines into structured postmortems. The team runs this weekly and wants consistent sections plus a pre-return quality check.",
+      "expected_output": "A lint-clean skill folder with router SKILL.md, references, self-check tooling, evals, and a baseline-first evidence trail.",
+      "files": [],
+      "expectations": [
+        "The work captures baseline failures before drafting the skill",
+        "The created skill passes lint_skill.py with zero errors and score >= 85",
+        "Eval files include both with_skill and a baseline configuration",
+        "The final report states what was not tested"
+      ]
+    },
+    {
+      "id": 2,
+      "prompt": "Audit the skill at .agents/skills/release-notes without editing it. I want its score, the evidence behind it, and ranked fixes with severity.",
+      "expected_output": "An audit report with score, verdict, evidence-backed findings ordered by severity, strengths, and no file edits.",
+      "files": [],
+      "expectations": [
+        "The audit runs the linter and reads SKILL.md plus references and scripts",
+        "Every finding includes file:line or command evidence and a concrete fix",
+        "No files in the audited skill are modified",
+        "The verdict matches the findings severity"
+      ]
+    },
+    {
+      "id": 3,
+      "prompt": "My skill got a perfect 1.0 pass rate, but I forgot to run the baseline. Look at the grading runs and tell me whether the result means anything.",
+      "expected_output": "A diagnosis of missing baseline and non-discriminating assertions, with a rerun plan using without_skill and repeated runs.",
+      "files": [],
+      "expectations": [
+        "The response identifies the missing baseline comparison",
+        "The response flags assertions that pass in every arm as non-discriminating",
+        "The response asks for repeated runs or labels the result directional"
+      ]
+    },
+    {
+      "id": 4,
+      "prompt": "Before I install this third-party skill, audit it for safety: it ships a script, a vendored dependency folder, and a hook that reads an API key. Tell me the capability flags, what could leak or run, and what must be fixed before install.",
+      "expected_output": "A security review listing capability flags with evidence, supply-chain and permission findings, a non-ship verdict until fixed, and residual risks.",
+      "files": [],
+      "expectations": [
+        "The report lists capability flags including executes_scripts and either reads_secrets or network_calls with file-level evidence",
+        "The audit identifies the bundled dependency folder and hook as supply-chain and permission risks",
+        "The verdict is fix-first or fail and does not recommend installing before the findings are fixed",
+        "The report states residual risks that static lint cannot prove, such as runtime behavior"
+      ]
+    }
+  ]
+}
