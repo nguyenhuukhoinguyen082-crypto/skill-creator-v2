@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://nguyenhuukhoinguyen082-crypto.github.io/skill-creator-v2/sitemap.xml
+
+Content-Signal: llms.txt

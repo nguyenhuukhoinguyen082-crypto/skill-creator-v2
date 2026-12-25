@@ -1,0 +1,19 @@
+# Skill Creator V2
+
+> An agent skill that builds, audits, evaluates, and packages other agent skills: a 10-stage pipeline, a 36-check audit rubric across nine categories, evals with a blind comparator, a security review, and packaged artifacts with the receipts.
+
+## What it is
+
+- Skill Creator V2 is an MIT-licensed agent skill for coding-agent harnesses. It is a fresh replacement for Anthropic's upstream skill-creator, not a fork of it.
+- It runs inside the harness you already use (Claude Code, OpenCode, Codex, or any harness that reads Agent Skills folders at `.agents/skills/`). No API keys, no network access.
+- The pipeline pairs a static lint (36 checks, 9 categories) with a baseline, repeated evals, a blind comparator, and an independent auditor brief. A perfect lint score is a floor, not a proof.
+
+## Links
+
+- Website: https://nguyenhuukhoinguyen082-crypto.github.io/skill-creator-v2/
+- Source: https://github.com/nguyenhuukhoinguyen082-crypto/skill-creator-v2
+
+## Measured claims
+
+- Lint of this skill's v2 pipeline against the same 36-check rubric: 100.0, versus 79.0 for the v1 baseline.
+- Known limits, stated on the site: no live-model head-to-head between v1 and v2.1.0; no external security scanner was run; static lint cannot prove the absence of semantic prompt injection.

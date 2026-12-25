@@ -3,19 +3,63 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>skill-creator-v2 — build a skill that holds up</title>
-  <meta name="description" content="An agent skill that builds, audits, evaluates, and packages other agent skills. 10 stages, 36 checks, 9 categories, a security review and the receipts.">
+  <title>Skill Creator V2 — build a skill that holds up</title>
+  <meta name="description" content="Skill Creator V2 is an agent skill that builds, audits, evaluates, and packages other agent skills. 10 stages, 36 checks, a security review and the receipts.">
   <meta name="theme-color" content="#ffffff">
+  <link rel="canonical" href="https://nguyenhuukhoinguyen082-crypto.github.io/skill-creator-v2/">
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
-  <meta property="og:title" content="skill-creator-v2 — build a skill that holds up">
-  <meta property="og:description" content="An agent skill that builds, audits, evaluates, and packages other agent skills. 10 stages, 36 checks, 9 categories, with the receipts.">
+  <meta property="og:title" content="Skill Creator V2 — build a skill that holds up">
+  <meta property="og:description" content="Skill Creator V2 is an agent skill that builds, audits, evaluates, and packages other agent skills. 10 stages, 36 checks, a security review and the receipts.">
   <meta property="og:type" content="website">
+  <meta property="og:url" content="https://nguyenhuukhoinguyen082-crypto.github.io/skill-creator-v2/">
+  <meta property="og:site_name" content="Skill Creator V2">
+  <meta property="og:image" content="https://nguyenhuukhoinguyen082-crypto.github.io/skill-creator-v2/assets/og.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Skill Creator V2 brand card">
+  <meta name="twitter:card" content="summary_large_image">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..600&family=Martian+Mono:wght@400..500&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
   <script>document.documentElement.className = 'js';</script>
   <script src="app.js" defer></script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebSite",
+        "name": "Skill Creator V2",
+        "url": "https://nguyenhuukhoinguyen082-crypto.github.io/skill-creator-v2/",
+        "description": "Skill Creator V2 is an agent skill that builds, audits, evaluates, and packages other agent skills. 10 stages, 36 checks, a security review and the receipts."
+      },
+      {
+        "@type": "SoftwareApplication",
+        "name": "Skill Creator V2",
+        "url": "https://nguyenhuukhoinguyen082-crypto.github.io/skill-creator-v2/",
+        "applicationCategory": "DeveloperApplication",
+        "operatingSystem": "Any",
+        "license": "https://opensource.org/licenses/MIT",
+        "description": "Skill Creator V2 is an agent skill that builds, audits, evaluates, and packages other agent skills. 10 stages, 36 checks, a security review and the receipts.",
+        "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+        "sameAs": ["https://github.com/nguyenhuukhoinguyen082-crypto/skill-creator-v2"]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          { "@type": "Question", "name": "Is this Anthropic's skill-creator?", "acceptedAnswer": { "@type": "Answer", "text": "No. It is a fresh replacement built from the Agent Skills specification, OWASP AST10, and a December 2026 research dossier. Anthropic's upstream skill is only the baseline it is compared against." } },
+          { "@type": "Question", "name": "Does it need an API key or network access?", "acceptedAnswer": { "@type": "Answer", "text": "No. None of the bundled scripts use the network. The skill runs inside whatever agent harness you already use, and evals run through that harness." } },
+          { "@type": "Question", "name": "Which harnesses does it work in?", "acceptedAnswer": { "@type": "Answer", "text": "Any harness that reads Agent Skills folders: Claude Code, OpenCode, Codex, and generic harnesses following .agents/skills/. Stage 0 probes the harness and records a fallback when subagents, shell, or file writes are missing." } },
+          { "@type": "Question", "name": "What stops it from being gamed by its own linter?", "acceptedAnswer": { "@type": "Answer", "text": "Nothing stops a static linter from being gamed. That is why the pipeline pairs lint with a baseline, repeated evals, a blind comparator, and an independent auditor brief. A 100 lint score is a floor, not a proof." } },
+          { "@type": "Question", "name": "What is not proven?", "acceptedAnswer": { "@type": "Answer", "text": "No live-model head-to-head between v1 and v2.1.0 was completed. The research dossier is desk research: vendor publications and preprints, cited but not reproduced. No external security scanner was run, and static lint cannot prove the absence of semantic prompt injection." } },
+          { "@type": "Question", "name": "How do I use it in a plugin?", "acceptedAnswer": { "@type": "Answer", "text": "Pick the Plugin or Package-only mode. The pipeline covers plugin layout, manifest, commands, agents, hooks, and MCP review, and package_skill.py --plugin builds a validated zip with a sha256 manifest." } },
+          { "@type": "Question", "name": "What license is it under?", "acceptedAnswer": { "@type": "Answer", "text": "MIT. Use it, fork it, ship it." } }
+        ]
+      }
+    ]
+  }
+  </script>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -75,7 +119,7 @@
 
         <div class="hero-body">
           <h1 class="hero-title" id="hero-title">Build a skill that holds up.</h1>
-          <p class="hero-context lead">An agent skill that builds, audits, evaluates, and packages other agent skills — with the receipts.</p>
+          <p class="hero-context lead">Skill Creator V2 is an agent skill that builds, audits, evaluates, and packages other agent skills — with the receipts.</p>
           <div class="hero-action action">
             <a class="ts-button" href="#install">Install the skill</a>
             <a class="text-link" href="#evidence">See the evidence</a>
