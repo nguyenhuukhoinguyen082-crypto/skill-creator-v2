@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 40" width="40" height="40" role="img" aria-label="skill-creator-v2 mark">
+  <rect width="40" height="40" rx="9" fill="#0a3bd1"/>
+  <path d="M9 26a11 11 0 0 1 22 0" fill="none" stroke="#ffffff" stroke-width="5" stroke-linecap="round"/>
+  <circle cx="20" cy="26" r="3.2" fill="#ffffff"/>
+</svg>
